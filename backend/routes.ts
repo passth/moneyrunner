@@ -40,7 +40,7 @@ router.get("/auth/redirect/", async (req: any, res) => {
 
 /* Returns current user information */
 router.get("/auth/me", middlewares.authenticate, async (req: any, res: any) =>
-  res.status(200).json(req.user)
+  res.status(200).json(req.user),
 );
 
 /** List funds */
@@ -144,7 +144,7 @@ router.get("/subscriptions/:id", middlewares.authenticate, async (req: any, res:
         subscription.fund_closing.fund.id,
         subscription.fund_closing.id,
         subscription.id,
-        req.user
+        req.user,
       );
     } catch (e) {
       console.error("Error creating embedded session:", e);

@@ -1,20 +1,14 @@
 {
-    "extends": "./tsconfig.json",
-    "compilerOptions": {
-        "composite": true,
-        "sourceMap": true,
-        "jsx": "react",
-        "allowJs": true,
-        "paths": {
-            "components/*": [
-                "./frontend/components/*"
-            ],
-            "services/*": [
-                "./frontend/services/*"
-            ],
-        }
-    },
-    "include": [
-        "./frontend/**/*"
-    ]
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "sourceMap": true,
+    "jsx": "react",
+    "allowJs": true,
+    "paths": {
+      "components/*": ["./frontend/components/*"],
+      "services/*": ["./frontend/services/*"]
+    }
+  },
+  "include": ["./frontend/**/*"]
 }

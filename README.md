@@ -1,14 +1,14 @@
 ## Moneyrunner
-Moneyrunner is a demo application to showcase Passthrough's API integration.
 
+Moneyrunner is a demo application to showcase Passthrough's API integration.
 
 ### Getting started
 
 1. Go to localhost:8000 Django admin and set "Public API enabled" to yes for
-the organization you want to test with.
+   the organization you want to test with.
 
 2. Go to the Organization settings page and "Add API Key".
-    1. No need to check "Enable webhooks" when adding the API key.
+   1. No need to check "Enable webhooks" when adding the API key.
 
 ```bash
 cd ~/passthrough/moneyrunner
@@ -46,6 +46,7 @@ npm run sdk
 ```
 
 ### Deploying
+
 Any commit merged to main will be automatically deployed.
 
 ### License

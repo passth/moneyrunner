@@ -1,10 +1,5 @@
 {
-  "plugins": [
-    "typescript",
-    "react",
-    "import",
-    "jsx-a11y"
-  ],
+  "plugins": ["typescript", "react", "import", "jsx-a11y"],
   "categories": {
     "correctness": "off"
   },
@@ -12,56 +7,23 @@
     "browser": true,
     "node": true
   },
-  "ignorePatterns": [
-    "node_modules/",
-    "dist/"
-  ],
+  "ignorePatterns": ["node_modules/", "dist/"],
   "rules": {
-    "@typescript-eslint/no-duplicate-enum-values": [
-      "error"
-    ],
-    "@typescript-eslint/no-empty-object-type": [
-      "error"
-    ],
-    "@typescript-eslint/no-extra-non-null-assertion": [
-      "error"
-    ],
-    "@typescript-eslint/no-misused-new": [
-      "error"
-    ],
-    "@typescript-eslint/no-namespace": [
-      "error"
-    ],
-    "@typescript-eslint/no-non-null-asserted-optional-chain": [
-      "error"
-    ],
-    "@typescript-eslint/no-require-imports": [
-      "error"
-    ],
-    "@typescript-eslint/no-this-alias": [
-      "error"
-    ],
-    "@typescript-eslint/no-unnecessary-type-constraint": [
-      "error"
-    ],
-    "@typescript-eslint/no-unsafe-declaration-merging": [
-      "error"
-    ],
-    "@typescript-eslint/no-unsafe-function-type": [
-      "error"
-    ],
-    "@typescript-eslint/no-wrapper-object-types": [
-      "error"
-    ],
-    "@typescript-eslint/prefer-as-const": [
-      "error"
-    ],
-    "@typescript-eslint/prefer-namespace-keyword": [
-      "error"
-    ],
-    "@typescript-eslint/triple-slash-reference": [
-      "error"
-    ],
+    "@typescript-eslint/no-duplicate-enum-values": ["error"],
+    "@typescript-eslint/no-empty-object-type": ["error"],
+    "@typescript-eslint/no-extra-non-null-assertion": ["error"],
+    "@typescript-eslint/no-misused-new": ["error"],
+    "@typescript-eslint/no-namespace": ["error"],
+    "@typescript-eslint/no-non-null-asserted-optional-chain": ["error"],
+    "@typescript-eslint/no-require-imports": ["error"],
+    "@typescript-eslint/no-this-alias": ["error"],
+    "@typescript-eslint/no-unnecessary-type-constraint": ["error"],
+    "@typescript-eslint/no-unsafe-declaration-merging": ["error"],
+    "@typescript-eslint/no-unsafe-function-type": ["error"],
+    "@typescript-eslint/no-wrapper-object-types": ["error"],
+    "@typescript-eslint/prefer-as-const": ["error"],
+    "@typescript-eslint/prefer-namespace-keyword": ["error"],
+    "@typescript-eslint/triple-slash-reference": ["error"],
     "array-callback-return": [
       "error",
       {
@@ -77,9 +39,7 @@
         "requireReturnForObjectLiteral": false
       }
     ],
-    "block-scoped-var": [
-      "error"
-    ],
+    "block-scoped-var": ["error"],
     "class-methods-use-this": [
       "error",
       {
@@ -110,12 +70,8 @@
         "commentPattern": "^no default$"
       }
     ],
-    "default-case-last": [
-      "error"
-    ],
-    "default-param-last": [
-      "error"
-    ],
+    "default-case-last": ["error"],
+    "default-param-last": ["error"],
     "eqeqeq": [
       "error",
       "always",
@@ -123,21 +79,11 @@
         "null": "ignore"
       }
     ],
-    "for-direction": [
-      "error"
-    ],
-    "func-names": [
-      "warn"
-    ],
-    "grouped-accessor-pairs": [
-      "error"
-    ],
-    "guard-for-in": [
-      "error"
-    ],
-    "import/export": [
-      "error"
-    ],
+    "for-direction": ["error"],
+    "func-names": ["warn"],
+    "grouped-accessor-pairs": ["error"],
+    "guard-for-in": ["error"],
+    "import/export": ["error"],
     "import/extensions": [
       "error",
       "ignorePackages",
@@ -148,21 +94,11 @@
         "tsx": "never"
       }
     ],
-    "import/first": [
-      "error"
-    ],
-    "import/named": [
-      "error"
-    ],
-    "import/newline-after-import": [
-      "error"
-    ],
-    "import/no-absolute-path": [
-      "error"
-    ],
-    "import/no-amd": [
-      "error"
-    ],
+    "import/first": ["error"],
+    "import/named": ["error"],
+    "import/newline-after-import": ["error"],
+    "import/no-absolute-path": ["error"],
+    "import/no-amd": ["error"],
     "import/no-cycle": [
       "error",
       {
@@ -170,33 +106,16 @@
         "allowUnsafeDynamicCyclicDependency": false
       }
     ],
-    "import/no-duplicates": [
-      "error"
-    ],
-    "import/no-dynamic-require": [
-      "error"
-    ],
-    "import/no-mutable-exports": [
-      "error"
-    ],
-    "import/no-named-default": [
-      "error"
-    ],
-    "import/no-self-import": [
-      "error"
-    ],
-    "import/no-webpack-loader-syntax": [
-      "error"
-    ],
+    "import/no-duplicates": ["error"],
+    "import/no-dynamic-require": ["error"],
+    "import/no-mutable-exports": ["error"],
+    "import/no-named-default": ["error"],
+    "import/no-self-import": ["error"],
+    "import/no-webpack-loader-syntax": ["error"],
     "jsx-a11y/alt-text": [
       "error",
       {
-        "elements": [
-          "img",
-          "object",
-          "area",
-          "input[type=\"image\"]"
-        ],
+        "elements": ["img", "object", "area", "input[type=\"image\"]"],
         "img": [],
         "object": [],
         "area": [],
@@ -212,56 +131,28 @@
     "jsx-a11y/anchor-is-valid": [
       "error",
       {
-        "components": [
-          "Link"
-        ],
-        "specialLink": [
-          "to"
-        ],
-        "aspects": [
-          "noHref",
-          "invalidHref",
-          "preferButton"
-        ]
+        "components": ["Link"],
+        "specialLink": ["to"],
+        "aspects": ["noHref", "invalidHref", "preferButton"]
       }
     ],
-    "jsx-a11y/aria-activedescendant-has-tabindex": [
-      "error"
-    ],
-    "jsx-a11y/aria-props": [
-      "error"
-    ],
-    "jsx-a11y/aria-proptypes": [
-      "error"
-    ],
+    "jsx-a11y/aria-activedescendant-has-tabindex": ["error"],
+    "jsx-a11y/aria-props": ["error"],
+    "jsx-a11y/aria-proptypes": ["error"],
     "jsx-a11y/aria-role": [
       "error",
       {
         "ignoreNonDOM": false
       }
     ],
-    "jsx-a11y/aria-unsupported-elements": [
-      "error"
-    ],
-    "jsx-a11y/click-events-have-key-events": [
-      "error"
-    ],
+    "jsx-a11y/aria-unsupported-elements": ["error"],
+    "jsx-a11y/click-events-have-key-events": ["error"],
     "jsx-a11y/control-has-associated-label": [
       "error",
       {
-        "labelAttributes": [
-          "label"
-        ],
+        "labelAttributes": ["label"],
         "controlComponents": [],
-        "ignoreElements": [
-          "audio",
-          "canvas",
-          "embed",
-          "input",
-          "textarea",
-          "tr",
-          "video"
-        ],
+        "ignoreElements": ["audio", "canvas", "embed", "input", "textarea", "tr", "video"],
         "ignoreRoles": [
           "grid",
           "listbox",
@@ -280,23 +171,13 @@
     "jsx-a11y/heading-has-content": [
       "error",
       {
-        "components": [
-          ""
-        ]
+        "components": [""]
       }
     ],
-    "jsx-a11y/html-has-lang": [
-      "error"
-    ],
-    "jsx-a11y/iframe-has-title": [
-      "error"
-    ],
-    "jsx-a11y/img-redundant-alt": [
-      "error"
-    ],
-    "jsx-a11y/interactive-supports-focus": [
-      "error"
-    ],
+    "jsx-a11y/html-has-lang": ["error"],
+    "jsx-a11y/iframe-has-title": ["error"],
+    "jsx-a11y/img-redundant-alt": ["error"],
+    "jsx-a11y/interactive-supports-focus": ["error"],
     "jsx-a11y/label-has-associated-control": [
       "error",
       {
@@ -307,9 +188,7 @@
         "depth": 25
       }
     ],
-    "jsx-a11y/lang": [
-      "error"
-    ],
+    "jsx-a11y/lang": ["error"],
     "jsx-a11y/media-has-caption": [
       "error",
       {
@@ -318,12 +197,8 @@
         "track": []
       }
     ],
-    "jsx-a11y/mouse-events-have-key-events": [
-      "error"
-    ],
-    "jsx-a11y/no-access-key": [
-      "error"
-    ],
+    "jsx-a11y/mouse-events-have-key-events": ["error"],
+    "jsx-a11y/no-access-key": ["error"],
     "jsx-a11y/no-autofocus": [
       "error",
       {
@@ -333,247 +208,111 @@
     "jsx-a11y/no-distracting-elements": [
       "error",
       {
-        "elements": [
-          "marquee",
-          "blink"
-        ]
+        "elements": ["marquee", "blink"]
       }
     ],
     "jsx-a11y/no-interactive-element-to-noninteractive-role": [
       "error",
       {
-        "tr": [
-          "none",
-          "presentation"
-        ]
+        "tr": ["none", "presentation"]
       }
     ],
     "jsx-a11y/no-noninteractive-element-interactions": [
       "error",
       {
-        "handlers": [
-          "onClick",
-          "onMouseDown",
-          "onMouseUp",
-          "onKeyPress",
-          "onKeyDown",
-          "onKeyUp"
-        ]
+        "handlers": ["onClick", "onMouseDown", "onMouseUp", "onKeyPress", "onKeyDown", "onKeyUp"]
       }
     ],
     "jsx-a11y/no-noninteractive-element-to-interactive-role": [
       "error",
       {
-        "ul": [
-          "listbox",
-          "menu",
-          "menubar",
-          "radiogroup",
-          "tablist",
-          "tree",
-          "treegrid"
-        ],
-        "ol": [
-          "listbox",
-          "menu",
-          "menubar",
-          "radiogroup",
-          "tablist",
-          "tree",
-          "treegrid"
-        ],
-        "li": [
-          "menuitem",
-          "option",
-          "row",
-          "tab",
-          "treeitem"
-        ],
-        "table": [
-          "grid"
-        ],
-        "td": [
-          "gridcell"
-        ]
+        "ul": ["listbox", "menu", "menubar", "radiogroup", "tablist", "tree", "treegrid"],
+        "ol": ["listbox", "menu", "menubar", "radiogroup", "tablist", "tree", "treegrid"],
+        "li": ["menuitem", "option", "row", "tab", "treeitem"],
+        "table": ["grid"],
+        "td": ["gridcell"]
       }
     ],
     "jsx-a11y/no-noninteractive-tabindex": [
       "error",
       {
         "tags": [],
-        "roles": [
-          "tabpanel"
-        ]
+        "roles": ["tabpanel"]
       }
     ],
-    "jsx-a11y/no-redundant-roles": [
-      "error"
-    ],
+    "jsx-a11y/no-redundant-roles": ["error"],
     "jsx-a11y/no-static-element-interactions": [
       "error",
       {
-        "handlers": [
-          "onClick",
-          "onMouseDown",
-          "onMouseUp",
-          "onKeyPress",
-          "onKeyDown",
-          "onKeyUp"
-        ]
+        "handlers": ["onClick", "onMouseDown", "onMouseUp", "onKeyPress", "onKeyDown", "onKeyUp"]
       }
     ],
-    "jsx-a11y/role-has-required-aria-props": [
-      "error"
-    ],
-    "jsx-a11y/role-supports-aria-props": [
-      "error"
-    ],
-    "jsx-a11y/scope": [
-      "error"
-    ],
-    "jsx-a11y/tabindex-no-positive": [
-      "error"
-    ],
-    "max-classes-per-file": [
-      "error",
-      1
-    ],
+    "jsx-a11y/role-has-required-aria-props": ["error"],
+    "jsx-a11y/role-supports-aria-props": ["error"],
+    "jsx-a11y/scope": ["error"],
+    "jsx-a11y/tabindex-no-positive": ["error"],
+    "max-classes-per-file": ["error", 1],
     "new-cap": [
       "error",
       {
         "newIsCap": true,
         "newIsCapExceptions": [],
         "capIsNew": false,
-        "capIsNewExceptions": [
-          "Immutable.Map",
-          "Immutable.Set",
-          "Immutable.List"
-        ],
+        "capIsNewExceptions": ["Immutable.Map", "Immutable.Set", "Immutable.List"],
         "properties": true
       }
     ],
-    "no-alert": [
-      "warn"
-    ],
-    "no-array-constructor": [
-      "error"
-    ],
-    "no-async-promise-executor": [
-      "error"
-    ],
-    "no-await-in-loop": [
-      "error"
-    ],
-    "no-bitwise": [
-      "error"
-    ],
-    "no-caller": [
-      "error"
-    ],
-    "no-case-declarations": [
-      "error"
-    ],
-    "no-compare-neg-zero": [
-      "error"
-    ],
-    "no-cond-assign": [
-      "error",
-      "always"
-    ],
-    "no-constant-condition": [
-      "warn"
-    ],
-    "no-constructor-return": [
-      "error"
-    ],
-    "no-continue": [
-      "error"
-    ],
-    "no-control-regex": [
-      "error"
-    ],
-    "no-debugger": [
-      "error"
-    ],
-    "no-delete-var": [
-      "error"
-    ],
-    "no-dupe-else-if": [
-      "error"
-    ],
-    "no-duplicate-case": [
-      "error"
-    ],
+    "no-alert": ["warn"],
+    "no-array-constructor": ["error"],
+    "no-async-promise-executor": ["error"],
+    "no-await-in-loop": ["error"],
+    "no-bitwise": ["error"],
+    "no-caller": ["error"],
+    "no-case-declarations": ["error"],
+    "no-compare-neg-zero": ["error"],
+    "no-cond-assign": ["error", "always"],
+    "no-constant-condition": ["warn"],
+    "no-constructor-return": ["error"],
+    "no-continue": ["error"],
+    "no-control-regex": ["error"],
+    "no-debugger": ["error"],
+    "no-delete-var": ["error"],
+    "no-dupe-else-if": ["error"],
+    "no-duplicate-case": ["error"],
     "no-else-return": [
       "error",
       {
         "allowElseIf": false
       }
     ],
-    "no-empty": [
-      "error"
-    ],
-    "no-empty-character-class": [
-      "error"
-    ],
+    "no-empty": ["error"],
+    "no-empty-character-class": ["error"],
     "no-empty-function": [
       "error",
       {
-        "allow": [
-          "arrowFunctions",
-          "functions",
-          "methods"
-        ]
+        "allow": ["arrowFunctions", "functions", "methods"]
       }
     ],
-    "no-empty-pattern": [
-      "error"
-    ],
-    "no-eval": [
-      "error"
-    ],
-    "no-ex-assign": [
-      "error"
-    ],
-    "no-extend-native": [
-      "error"
-    ],
-    "no-extra-bind": [
-      "error"
-    ],
-    "no-extra-boolean-cast": [
-      "error"
-    ],
-    "no-extra-label": [
-      "error"
-    ],
-    "no-fallthrough": [
-      "error"
-    ],
+    "no-empty-pattern": ["error"],
+    "no-eval": ["error"],
+    "no-ex-assign": ["error"],
+    "no-extend-native": ["error"],
+    "no-extra-bind": ["error"],
+    "no-extra-boolean-cast": ["error"],
+    "no-extra-label": ["error"],
+    "no-fallthrough": ["error"],
     "no-global-assign": [
       "error",
       {
         "exceptions": []
       }
     ],
-    "no-implied-eval": [
-      "error"
-    ],
-    "no-inner-declarations": [
-      "error"
-    ],
-    "no-invalid-regexp": [
-      "error"
-    ],
-    "no-irregular-whitespace": [
-      "error"
-    ],
-    "no-iterator": [
-      "error"
-    ],
-    "no-label-var": [
-      "error"
-    ],
+    "no-implied-eval": ["error"],
+    "no-inner-declarations": ["error"],
+    "no-invalid-regexp": ["error"],
+    "no-irregular-whitespace": ["error"],
+    "no-iterator": ["error"],
+    "no-label-var": ["error"],
     "no-labels": [
       "error",
       {
@@ -581,42 +320,18 @@
         "allowSwitch": false
       }
     ],
-    "no-lone-blocks": [
-      "error"
-    ],
-    "no-lonely-if": [
-      "error"
-    ],
-    "no-loop-func": [
-      "error"
-    ],
-    "no-loss-of-precision": [
-      "error"
-    ],
-    "no-misleading-character-class": [
-      "error"
-    ],
-    "no-multi-assign": [
-      "error"
-    ],
-    "no-multi-str": [
-      "error"
-    ],
-    "no-nested-ternary": [
-      "error"
-    ],
-    "no-new": [
-      "error"
-    ],
-    "no-new-func": [
-      "error"
-    ],
-    "no-new-wrappers": [
-      "error"
-    ],
-    "no-nonoctal-decimal-escape": [
-      "error"
-    ],
+    "no-lone-blocks": ["error"],
+    "no-lonely-if": ["error"],
+    "no-loop-func": ["error"],
+    "no-loss-of-precision": ["error"],
+    "no-misleading-character-class": ["error"],
+    "no-multi-assign": ["error"],
+    "no-multi-str": ["error"],
+    "no-nested-ternary": ["error"],
+    "no-new": ["error"],
+    "no-new-func": ["error"],
+    "no-new-wrappers": ["error"],
+    "no-nonoctal-decimal-escape": ["error"],
     "no-param-reassign": [
       "error",
       {
@@ -636,25 +351,14 @@
         ]
       }
     ],
-    "no-plusplus": [
-      "error"
-    ],
-    "no-proto": [
-      "error"
-    ],
-    "no-prototype-builtins": [
-      "error"
-    ],
-    "no-regex-spaces": [
-      "error"
-    ],
+    "no-plusplus": ["error"],
+    "no-proto": ["error"],
+    "no-prototype-builtins": ["error"],
+    "no-regex-spaces": ["error"],
     "no-restricted-exports": [
       "error",
       {
-        "restrictedNamedExports": [
-          "default",
-          "then"
-        ]
+        "restrictedNamedExports": ["default", "then"]
       }
     ],
     "no-restricted-globals": [
@@ -777,46 +481,25 @@
         "message": "Use the exponentiation operator (**) instead."
       }
     ],
-    "no-return-assign": [
-      "error",
-      "always"
-    ],
-    "no-script-url": [
-      "error"
-    ],
+    "no-return-assign": ["error", "always"],
+    "no-script-url": ["error"],
     "no-self-assign": [
       "error",
       {
         "props": true
       }
     ],
-    "no-self-compare": [
-      "error"
-    ],
-    "no-sequences": [
-      "error"
-    ],
-    "no-shadow": [
-      "error"
-    ],
-    "no-shadow-restricted-names": [
-      "error"
-    ],
-    "no-sparse-arrays": [
-      "error"
-    ],
-    "no-template-curly-in-string": [
-      "error"
-    ],
-    "no-throw-literal": [
-      "error"
-    ],
+    "no-self-compare": ["error"],
+    "no-sequences": ["error"],
+    "no-shadow": ["error"],
+    "no-shadow-restricted-names": ["error"],
+    "no-sparse-arrays": ["error"],
+    "no-template-curly-in-string": ["error"],
+    "no-throw-literal": ["error"],
     "no-underscore-dangle": [
       "error",
       {
-        "allow": [
-          "__REDUX_DEVTOOLS_EXTENSION_COMPOSE__"
-        ],
+        "allow": ["__REDUX_DEVTOOLS_EXTENSION_COMPOSE__"],
         "allowAfterThis": false,
         "allowAfterSuper": false,
         "enforceInMethodNames": true,
@@ -839,48 +522,28 @@
         "ignore": []
       }
     ],
-    "no-unsafe-finally": [
-      "error"
-    ],
+    "no-unsafe-finally": ["error"],
     "no-unsafe-optional-chaining": [
       "error",
       {
         "disallowArithmeticOperators": true
       }
     ],
-    "no-unused-expressions": [
-      "error"
-    ],
-    "no-unused-labels": [
-      "error"
-    ],
+    "no-unused-expressions": ["error"],
+    "no-unused-labels": ["error"],
     "no-unused-vars": [
       "error",
       {
         "caughtErrors": "none"
       }
     ],
-    "no-use-before-define": [
-      "warn"
-    ],
-    "no-useless-backreference": [
-      "error"
-    ],
-    "no-useless-catch": [
-      "error"
-    ],
-    "no-useless-computed-key": [
-      "error"
-    ],
-    "no-useless-concat": [
-      "error"
-    ],
-    "no-useless-constructor": [
-      "error"
-    ],
-    "no-useless-escape": [
-      "error"
-    ],
+    "no-use-before-define": ["warn"],
+    "no-useless-backreference": ["error"],
+    "no-useless-catch": ["error"],
+    "no-useless-computed-key": ["error"],
+    "no-useless-concat": ["error"],
+    "no-useless-constructor": ["error"],
+    "no-useless-escape": ["error"],
     "no-useless-rename": [
       "error",
       {
@@ -889,15 +552,9 @@
         "ignoreExport": false
       }
     ],
-    "no-useless-return": [
-      "error"
-    ],
-    "no-var": [
-      "error"
-    ],
-    "no-void": [
-      "error"
-    ],
+    "no-useless-return": ["error"],
+    "no-var": ["error"],
+    "no-void": ["error"],
     "object-shorthand": [
       "error",
       "always",
@@ -906,14 +563,8 @@
         "avoidQuotes": true
       }
     ],
-    "one-var": [
-      "error",
-      "never"
-    ],
-    "operator-assignment": [
-      "error",
-      "always"
-    ],
+    "one-var": ["error", "never"],
+    "operator-assignment": ["error", "always"],
     "prefer-arrow-callback": [
       "error",
       {
@@ -944,33 +595,19 @@
         "enforceForRenamedProperties": false
       }
     ],
-    "prefer-exponentiation-operator": [
-      "error"
-    ],
-    "prefer-numeric-literals": [
-      "error"
-    ],
-    "prefer-object-spread": [
-      "error"
-    ],
+    "prefer-exponentiation-operator": ["error"],
+    "prefer-numeric-literals": ["error"],
+    "prefer-object-spread": ["error"],
     "prefer-regex-literals": [
       "error",
       {
         "disallowRedundantWrapping": true
       }
     ],
-    "prefer-rest-params": [
-      "error"
-    ],
-    "prefer-spread": [
-      "error"
-    ],
-    "prefer-template": [
-      "error"
-    ],
-    "radix": [
-      "error"
-    ],
+    "prefer-rest-params": ["error"],
+    "prefer-spread": ["error"],
+    "prefer-template": ["error"],
+    "radix": ["error"],
     "react/button-has-type": [
       "error",
       {
@@ -996,33 +633,19 @@
     "react/jsx-filename-extension": [
       "error",
       {
-        "extensions": [
-          ".js",
-          ".jsx",
-          ".ts",
-          ".tsx"
-        ]
+        "extensions": [".js", ".jsx", ".ts", ".tsx"]
       }
     ],
-    "react/jsx-fragments": [
-      "error",
-      "syntax"
-    ],
-    "react/jsx-no-comment-textnodes": [
-      "error"
-    ],
-    "react/jsx-no-constructed-context-values": [
-      "error"
-    ],
+    "react/jsx-fragments": ["error", "syntax"],
+    "react/jsx-no-comment-textnodes": ["error"],
+    "react/jsx-no-constructed-context-values": ["error"],
     "react/jsx-no-duplicate-props": "error",
     "react/jsx-no-script-url": [
       "error",
       [
         {
           "name": "Link",
-          "props": [
-            "to"
-          ]
+          "props": ["to"]
         }
       ]
     ],
@@ -1034,12 +657,8 @@
         "forms": false
       }
     ],
-    "react/jsx-no-undef": [
-      "error"
-    ],
-    "react/jsx-no-useless-fragment": [
-      "error"
-    ],
+    "react/jsx-no-undef": ["error"],
+    "react/jsx-no-useless-fragment": ["error"],
     "react/jsx-pascal-case": [
       "error",
       {
@@ -1047,94 +666,38 @@
         "ignore": []
       }
     ],
-    "react/no-array-index-key": [
-      "error"
-    ],
-    "react/no-children-prop": [
-      "error"
-    ],
-    "react/no-danger": [
-      "warn"
-    ],
-    "react/no-danger-with-children": [
-      "error"
-    ],
-    "react/no-did-update-set-state": [
-      "error"
-    ],
-    "react/no-find-dom-node": [
-      "error"
-    ],
-    "react/no-is-mounted": [
-      "error"
-    ],
-    "react/no-namespace": [
-      "error"
-    ],
-    "react/no-redundant-should-component-update": [
-      "error"
-    ],
-    "react/no-render-return-value": [
-      "error"
-    ],
-    "react/no-string-refs": [
-      "error"
-    ],
-    "react/no-this-in-sfc": [
-      "error"
-    ],
-    "react/no-unknown-property": [
-      "error"
-    ],
-    "react/no-unstable-nested-components": [
-      "error"
-    ],
-    "react/no-will-update-set-state": [
-      "error"
-    ],
-    "react/prefer-es6-class": [
-      "error",
-      "always"
-    ],
-    "react/react-in-jsx-scope": [
-      "error"
-    ],
-    "react/require-render-return": [
-      "error"
-    ],
-    "react/self-closing-comp": [
-      "error"
-    ],
-    "react/state-in-constructor": [
-      "error",
-      "always"
-    ],
-    "react/style-prop-object": [
-      "error"
-    ],
-    "react/void-dom-elements-no-children": [
-      "error"
-    ],
-    "require-yield": [
-      "error"
-    ],
-    "symbol-description": [
-      "error"
-    ],
-    "use-isnan": [
-      "error"
-    ],
+    "react/no-array-index-key": ["error"],
+    "react/no-children-prop": ["error"],
+    "react/no-danger": ["warn"],
+    "react/no-danger-with-children": ["error"],
+    "react/no-did-update-set-state": ["error"],
+    "react/no-find-dom-node": ["error"],
+    "react/no-is-mounted": ["error"],
+    "react/no-namespace": ["error"],
+    "react/no-redundant-should-component-update": ["error"],
+    "react/no-render-return-value": ["error"],
+    "react/no-string-refs": ["error"],
+    "react/no-this-in-sfc": ["error"],
+    "react/no-unknown-property": ["error"],
+    "react/no-unstable-nested-components": ["error"],
+    "react/no-will-update-set-state": ["error"],
+    "react/prefer-es6-class": ["error", "always"],
+    "react/react-in-jsx-scope": ["error"],
+    "react/require-render-return": ["error"],
+    "react/self-closing-comp": ["error"],
+    "react/state-in-constructor": ["error", "always"],
+    "react/style-prop-object": ["error"],
+    "react/void-dom-elements-no-children": ["error"],
+    "require-yield": ["error"],
+    "symbol-description": ["error"],
+    "use-isnan": ["error"],
     "valid-typeof": [
       "error",
       {
         "requireStringLiterals": true
       }
     ],
-    "vars-on-top": [
-      "error"
-    ],
-    "yoda": [
-      "error"
-    ]
+    "vars-on-top": ["error"],
+    "yoda": ["error"]
   }
 }

@@ -13,13 +13,8 @@
     "declaration": true,
     "declarationDir": "./dist/types"
   },
-  "include": [
-    "backend/**/*",
-    "frontend/**/*"
-  ],
-  "exclude": [
-    "node_modules"
-  ],
+  "include": ["backend/**/*", "frontend/**/*"],
+  "exclude": ["node_modules"],
   "references": [
     {
       "path": "./tsconfig.backend.json"

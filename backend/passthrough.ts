@@ -52,8 +52,8 @@ export class PassthroughClient {
     try {
       const response = await this.instance.get<PaginatedResponse<InvestorClosing>>(
         `/funds/${fundId}/fund-closings/all/investor-closings/?email=${encodeURIComponent(
-          userEmail
-        )}`
+          userEmail,
+        )}`,
       );
       return response.data.results;
     } catch (error) {
@@ -68,7 +68,7 @@ export class PassthroughClient {
   async getInvestorClosing(id: string): Promise<InvestorClosing> {
     try {
       const response = await this.instance.get<InvestorClosing>(
-        `/funds/all/fund-closings/all/investor-closings/${id}/`
+        `/funds/all/fund-closings/all/investor-closings/${id}/`,
       );
       return response.data;
     } catch (error) {
@@ -86,7 +86,7 @@ export class PassthroughClient {
   async createInvestorClosing(
     fundId: string,
     user: User,
-    legalName?: string
+    legalName?: string,
   ): Promise<InvestorClosing> {
     try {
       const url = `/funds/${fundId}/fund-closings/default/investor-closings/`;
@@ -103,7 +103,7 @@ export class PassthroughClient {
     } catch (error) {
       const { status, data = {} } = error.response || {};
       throw new Error(
-        `Failed createInvestorClosing(): status=${status} data=${JSON.stringify(data)}`
+        `Failed createInvestorClosing(): status=${status} data=${JSON.stringify(data)}`,
       );
     }
   }
@@ -117,7 +117,7 @@ export class PassthroughClient {
   async sendInvestorClosing(
     fundId: string,
     closingId: string,
-    investorClosingId: string
+    investorClosingId: string,
   ): Promise<void> {
     try {
       const url = `/funds/${fundId}/fund-closings/${closingId}/investor-closings/send/`;
@@ -128,7 +128,7 @@ export class PassthroughClient {
     } catch (error) {
       const { status, data = {} } = error.response || {};
       throw new Error(
-        `Failed sendInvestorClosing(): status=${status} data=${JSON.stringify(data)}`
+        `Failed sendInvestorClosing(): status=${status} data=${JSON.stringify(data)}`,
       );
     }
   }
@@ -143,7 +143,7 @@ export class PassthroughClient {
     fundId: string,
     closingId: string,
     investorClosingId: string,
-    user: User
+    user: User,
   ): Promise<string> {
     try {
       const url =
@@ -157,7 +157,7 @@ export class PassthroughClient {
     } catch (error) {
       const { status, data = {} } = error.response || {};
       throw new Error(
-        `Failed createEmbeddedSession(): status=${status} data=${JSON.stringify(data)}`
+        `Failed createEmbeddedSession(): status=${status} data=${JSON.stringify(data)}`,
       );
     }
   }

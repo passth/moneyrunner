@@ -13,5 +13,5 @@ createRoot(document.getElementById("root") as HTMLElement).render(
       <CssBaseline />
       <App />
     </>
-  </CustomThemeProvider>
+  </CustomThemeProvider>,
 );

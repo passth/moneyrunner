@@ -11,6 +11,7 @@
 !package.json
 !package-lock.json
 !vite.config.mts
+!.oxfmtrc.jsonc
 !.oxlintrc.json
 
 backend/public/*
