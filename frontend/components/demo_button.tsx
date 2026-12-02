@@ -48,7 +48,9 @@ const useStyles = makeStyles((theme): any => ({
   },
 }));
 
-function updateReact(input, type, lastValue) {
+type ReactInput = HTMLInputElement & { _valueTracker?: { setValue: (value: string) => void } };
+
+function updateReact(input: ReactInput, type: string, lastValue: string) {
   const event: any = new Event(type, { bubbles: true });
   // hack React15
   event.simulated = true;
@@ -61,8 +63,8 @@ function updateReact(input, type, lastValue) {
   input.dispatchEvent(event);
 }
 
-export function forceInput(selector, value) {
-  const element = document.querySelector(selector);
+export function forceInput(selector: string, value: string) {
+  const element = document.querySelector<ReactInput>(selector);
 
   if (!element) {
     return null;

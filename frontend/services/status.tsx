@@ -25,7 +25,9 @@ export const useStatusStyles = makeStyles((theme) => ({
   },
 }));
 
-export const STATUS_CONFIG = {
+type StatusConfig = { category: string; dotClass: string; displayLabel: string };
+
+export const STATUS_CONFIG: Record<string, StatusConfig> = {
   sent: {
     category: "needs_attention",
     dotClass: "statusInProgress",

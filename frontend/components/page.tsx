@@ -21,7 +21,7 @@ const useStyles = makeStyles((theme) => ({
 
 interface PageProps {
   children: React.ReactNode;
-  size?: "md" | "lg" | null;
+  size?: "md" | "lg";
   title?: string;
   onBack?: () => void;
 }

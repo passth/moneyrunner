@@ -3,6 +3,8 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import { Error } from "components/error";
 import { protectRoute } from "services/auth";
 
+import { fundRoute, homeRoute, loginRoute, settingsRoute } from "./routes";
+
 import { FundListPage } from "./pages/fund_list";
 import { FundViewPage } from "./pages/fund_view";
 import { SubscriptionPage } from "./pages/subscription";
@@ -11,30 +13,30 @@ import { SettingsPage } from "./pages/settings";
 
 const router = createBrowserRouter([
   {
-    path: "/",
+    path: homeRoute.$path(),
     element: <FundListPage />,
     errorElement: <Error />,
     loader: protectRoute,
   },
   {
-    path: "/fund/:fundId",
+    path: fundRoute.$path(),
     element: <FundViewPage />,
     errorElement: <Error />,
     loader: protectRoute,
   },
   {
-    path: "/fund/:fundId/subscription/:subscriptionId",
+    path: fundRoute.subscription.$path(),
     element: <SubscriptionPage />,
     errorElement: <Error />,
     loader: protectRoute,
   },
   {
-    path: "/login",
+    path: loginRoute.$path(),
     element: <Login />,
     errorElement: <Error />,
   },
   {
-    path: "/settings",
+    path: settingsRoute.$path(),
     element: <SettingsPage />,
     errorElement: <Error />,
     loader: protectRoute,

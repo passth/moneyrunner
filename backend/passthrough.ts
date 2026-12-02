@@ -72,6 +72,7 @@ export class PassthroughClient {
       );
       return response.data;
     } catch (error) {
+      if (!axios.isAxiosError(error)) throw error;
       const { status } = error.response || {};
       throw new Error(`Failed getInvestorClosing(): status=${status}`);
     }
@@ -101,6 +102,7 @@ export class PassthroughClient {
       });
       return response.data.investor_closings[0];
     } catch (error) {
+      if (!axios.isAxiosError(error)) throw error;
       const { status, data = {} } = error.response || {};
       throw new Error(
         `Failed createInvestorClosing(): status=${status} data=${JSON.stringify(data)}`,
@@ -126,6 +128,7 @@ export class PassthroughClient {
         send_emails: false,
       });
     } catch (error) {
+      if (!axios.isAxiosError(error)) throw error;
       const { status, data = {} } = error.response || {};
       throw new Error(
         `Failed sendInvestorClosing(): status=${status} data=${JSON.stringify(data)}`,
@@ -155,6 +158,7 @@ export class PassthroughClient {
       });
       return response.data.token;
     } catch (error) {
+      if (!axios.isAxiosError(error)) throw error;
       const { status, data = {} } = error.response || {};
       throw new Error(
         `Failed createEmbeddedSession(): status=${status} data=${JSON.stringify(data)}`,

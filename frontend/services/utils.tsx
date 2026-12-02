@@ -1,7 +1,7 @@
 import useMediaQuery from "@mui/material/useMediaQuery";
 import { useTheme } from "@mui/material/styles";
 
-export const getCookie = (name) => {
+export const getCookie = (name: string) => {
   if (!document.cookie) {
     return null;
   }

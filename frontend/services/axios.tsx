@@ -1,5 +1,6 @@
 import axios from "axios";
 import { getHeaders } from "./utils";
+import { loginRoute } from "../routes";
 
 const instance = axios.create({
   withCredentials: true,
@@ -13,7 +14,7 @@ instance.interceptors.response.use(
 
     if (response?.status === 401) {
       window.localStorage.removeItem("user");
-      window.location.href = "/login";
+      window.location.href = loginRoute.$path();
     }
 
     return Promise.reject(error);

@@ -1,6 +1,7 @@
 import * as React from "react";
 import { Typography, ListItem, Paper } from "@mui/material";
 import { makeStyles } from "@mui/styles";
+import type { Fund } from "services/api";
 
 const useStyles = makeStyles((theme) => ({
   listItemContent: {
@@ -18,7 +19,7 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-export function FundList({ funds, onClick }) {
+export function FundList({ funds, onClick }: { funds: Fund[]; onClick: (fund: Fund) => void }) {
   const classes = useStyles();
   return (
     <div>

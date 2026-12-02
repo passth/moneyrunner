@@ -13,7 +13,7 @@
     "build:server": "NODE_OPTIONS=--max_old_space_size=2048 tsc -p ./tsconfig.backend.json",
     "build:watch": "concurrently \"npm:build:client:watch\" \"npm:build:server:watch\"",
     "build": "npm run build:client && npm run build:server",
-    "resetdb": "ts-node ./backend/bin/resetdb.ts"
+    "resetdb": "node ./dist/backend/bin/resetdb.js"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -41,9 +41,9 @@
     "react-dom": "^19.3.0",
     "react-number-format": "^5.4.5",
     "react-router-dom": "^7.18.7",
+    "react-router-typesafe-routes": "^2.2.1",
     "request-ip": "^3.3.0",
-    "socks": "^2.8.8",
-    "ts-node": "^10.9.1"
+    "socks": "^2.8.8"
   },
   "overrides": {
     "nanoid": "^3.3.18",
@@ -66,7 +66,7 @@
     "nodemon": "^3.0.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.89.0",
-    "typescript": "^4.9.5",
+    "typescript": "^7.0.2",
     "vite": "^8.3.4"
   }
 }

@@ -5,8 +5,13 @@ import lusca from "lusca";
 import { getUserById } from "./services";
 import * as db from "./db";
 
+const secret = process.env.MARKETPLACE_SECRET;
+if (!secret) {
+  throw new Error("MARKETPLACE_SECRET is not set");
+}
+
 export const sessionMiddleware = session({
-  secret: process.env.MARKETPLACE_SECRET,
+  secret,
   cookie: {
     maxAge: 60 * 60 * 1000,
     httpOnly: true,
@@ -21,7 +26,7 @@ export const sessionMiddleware = session({
 export const securityMiddleware = lusca({
   csrf: {
     cookie: { name: "_csrf" },
-    secret: process.env.MARKETPLACE_SECRET,
+    secret,
     blocklist: ["/api/passthrough-callback"], // Skip CSRF check for webhooks
   },
   xframe: "SAMEORIGIN",
@@ -49,5 +54,5 @@ export const defaultLimiter = rateLimit({
   max: 1000, // 1,000 requests per 1 minute
   message: "Too many requests, please try again later",
   // IP address from requestIp.mw(), as opposed to req.ip
-  keyGenerator: (req) => req.clientIp,
+  keyGenerator: (req) => req.clientIp ?? "",
 });

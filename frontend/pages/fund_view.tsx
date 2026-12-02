@@ -1,6 +1,7 @@
 import * as React from "react";
 import { Button, Box, CircularProgress, TextField, DialogContentText } from "@mui/material";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import { useTypedParams } from "react-router-typesafe-routes";
 import { Page } from "components/page";
 import { LoadingSkeleton } from "components/loading";
 import { EmptyState } from "components/empty_state";
@@ -10,11 +11,12 @@ import * as api from "services/api";
 import * as auth from "services/auth";
 import { isInProgress } from "services/status";
 import { Fund, Subscription } from "services/api";
+import { fundRoute, homeRoute } from "../routes";
 
 const inProgress = (sub: Subscription) => isInProgress(sub.status);
 
 export function FundViewPage() {
-  const { fundId } = useParams();
+  const { fundId } = useTypedParams(fundRoute);
   const [fund, setFund] = React.useState<Fund | null>(null);
   const [subscriptions, setSubscriptions] = React.useState<Subscription[] | null>(null);
   const [confirmDialogOpen, setConfirmDialogOpen] = React.useState(false);
@@ -47,7 +49,7 @@ export function FundViewPage() {
     setIsSubscribing(true);
     try {
       const data = await api.subscribe({ fundId, legalName });
-      navigate(`/fund/${fundId}/subscription/${data.id}/`);
+      navigate(fundRoute.subscription.$buildPath({ params: { fundId, subscriptionId: data.id } }));
     } catch {
       setIsSubscribing(false);
     }
@@ -58,11 +60,11 @@ export function FundViewPage() {
   };
 
   const handleSubscriptionClick = (subscriptionId: string) => {
-    navigate(`/fund/${fundId}/subscription/${subscriptionId}/`);
+    navigate(fundRoute.subscription.$buildPath({ params: { fundId, subscriptionId } }));
   };
 
   const handleBackClick = () => {
-    navigate("/");
+    navigate(homeRoute.$path());
   };
 
   return (

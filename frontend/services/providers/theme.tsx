@@ -2,21 +2,12 @@ import * as React from "react";
 import { ThemeProvider, StyledEngineProvider, createTheme } from "@mui/material/styles";
 import type { Theme as MuiTheme } from "@mui/material/styles";
 import { defaultTheme, darkTheme, buildTheme } from "../theme";
+import type { ThemeDefinition } from "../theme";
 
 declare module "@mui/styles/defaultTheme" {
   // eslint-disable-next-line @typescript-eslint/no-empty-object-type
   interface DefaultTheme extends MuiTheme {}
 }
-
-type ThemeDefinition = {
-  type: string;
-  backgroundColor: string;
-  primaryColor: {
-    main: string;
-    dark: string;
-    light: string;
-  };
-};
 
 type Theme = {
   name: string;
@@ -29,7 +20,7 @@ type ThemeValue = {
   setTheme: (name: string) => void;
 };
 
-export const CustomThemeContext = React.createContext<ThemeValue>(null);
+export const CustomThemeContext = React.createContext<ThemeValue | null>(null);
 
 export const THEMES: Theme[] = [
   {
@@ -44,7 +35,7 @@ export const THEMES: Theme[] = [
   },
 ];
 
-const THEME_MAP = THEMES.reduce((acc, theme) => {
+const THEME_MAP = THEMES.reduce<Record<string, Theme>>((acc, theme) => {
   acc[theme.name] = theme;
   return acc;
 }, {});
@@ -54,13 +45,16 @@ export const getStoredThemeName = () => window.localStorage.getItem("theme");
 export const setStoredThemeName = (themeName: string) =>
   window.localStorage.setItem("theme", themeName);
 
-export const CustomThemeProvider = ({ children }) => {
+export const CustomThemeProvider = ({ children }: { children: React.ReactNode }) => {
   const themeName = getStoredThemeName();
-  const [theme, setTheme] = React.useState<Theme>(THEME_MAP[themeName] || THEMES[0]);
+  const [theme, setTheme] = React.useState<Theme>((themeName && THEME_MAP[themeName]) || THEMES[0]);
   const muiTheme = buildTheme(theme.theme);
 
-  const updateTheme = (name: "default" | "dark") => {
+  const updateTheme = (name: string) => {
     const th = THEMES.find((t) => t.name === name);
+    if (!th) {
+      throw new Error(`Unknown theme: ${name}`);
+    }
     setStoredThemeName(th.name);
     setTheme(th);
   };
@@ -75,4 +69,10 @@ export const CustomThemeProvider = ({ children }) => {
   );
 };
 
-export const useCustomTheme = () => React.useContext(CustomThemeContext);
+export const useCustomTheme = () => {
+  const value = React.useContext(CustomThemeContext);
+  if (!value) {
+    throw new Error("useCustomTheme must be used within CustomThemeProvider");
+  }
+  return value;
+};

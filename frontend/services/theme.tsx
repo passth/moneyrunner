@@ -83,13 +83,23 @@ export const LIME_GREEN = "#21BF60";
 export const WHITE = "#FFFFFF";
 export const BLACK = "#000000";
 
-export const buildTheme = ({ primaryColor, backgroundColor, type }) => ({
+export type ThemeDefinition = {
+  type: "light" | "dark";
+  backgroundColor: string;
+  primaryColor: {
+    main: string;
+    dark: string;
+    light: string;
+  };
+};
+
+export const buildTheme = ({ primaryColor, backgroundColor, type }: ThemeDefinition) => ({
   // MUI v4 breakpoint values. v5 defaults shrink Container widths, which changes the SDK's layout
   breakpoints: {
     values: { xs: 0, sm: 600, md: 960, lg: 1280, xl: 1920 },
   },
   palette: {
-    mode: type as "light" | "dark",
+    mode: type,
     background: {
       default: backgroundColor,
     },
@@ -127,7 +137,7 @@ export const buildTheme = ({ primaryColor, backgroundColor, type }) => ({
   },
 });
 
-export const defaultTheme = {
+export const defaultTheme: ThemeDefinition = {
   type: "light",
   backgroundColor: "#FAF9FA",
   primaryColor: {
@@ -137,7 +147,7 @@ export const defaultTheme = {
   },
 };
 
-export const darkTheme = {
+export const darkTheme: ThemeDefinition = {
   type: "dark",
   backgroundColor: "#212121",
   primaryColor: {

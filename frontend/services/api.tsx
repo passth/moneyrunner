@@ -22,6 +22,11 @@ export type Subscription = {
   }>;
 };
 
+export type Settings = {
+  baseUrl?: string;
+  apiKey?: string;
+};
+
 export type SubscriptionResponse = {
   subscription: Subscription;
   token: string;
@@ -62,12 +67,12 @@ export const subscribe = async ({
   return data;
 };
 
-export const getSettings = async () => {
+export const getSettings = async (): Promise<Settings> => {
   const { data } = await axios.get("/api/settings/");
   return data;
 };
 
-export const updateSettings = async (settings: { baseUrl?: string; apiKey?: string }) => {
+export const updateSettings = async (settings: Settings) => {
   const { data } = await axios.patch("/api/settings/", settings);
   return data;
 };

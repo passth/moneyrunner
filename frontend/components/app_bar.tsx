@@ -13,6 +13,7 @@ import { useNavigate } from "react-router-dom";
 
 import { Logo } from "./logo";
 import { Dropdown } from "./dropdown";
+import { settingsRoute } from "../routes";
 
 const useStyles = makeStyles((theme) => ({
   root: {
@@ -65,7 +66,7 @@ export const AppBar = () => {
             />
             <Button
               color="inherit"
-              onClick={() => navigate("/settings")}
+              onClick={() => navigate(settingsRoute.$path())}
               startIcon={<SettingsIcon />}
             >
               Settings
@@ -90,7 +91,11 @@ export const AppBar = () => {
           selected={theme}
           onSelect={(t) => setTheme(t.name)}
         />
-        <Button color="inherit" onClick={() => navigate("/settings")} startIcon={<SettingsIcon />}>
+        <Button
+          color="inherit"
+          onClick={() => navigate(settingsRoute.$path())}
+          startIcon={<SettingsIcon />}
+        >
           Settings
         </Button>
         <Button color="inherit" onClick={logout} startIcon={<ExitToAppIcon />}>

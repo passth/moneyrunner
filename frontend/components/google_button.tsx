@@ -9,7 +9,13 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-export const GoogleButton = ({ onClick, disabled }) => {
+export const GoogleButton = ({
+  onClick,
+  disabled,
+}: {
+  onClick: (event: React.MouseEvent<HTMLButtonElement>) => void;
+  disabled: boolean;
+}) => {
   const classes = useStyles();
   return (
     <Button

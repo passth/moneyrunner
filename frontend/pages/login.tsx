@@ -40,7 +40,7 @@ export const Login = () => {
   const [loading] = React.useState(false);
   const [error, setError] = React.useState(null);
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: React.SyntheticEvent) => {
     event.preventDefault();
     login()
       .then((response: { data: { authUri: string } }) => {

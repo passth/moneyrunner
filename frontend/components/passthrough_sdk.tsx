@@ -56,7 +56,15 @@ declare global {
   }
 }
 
-export const PassthroughSDK = ({ onExpire, onFinish, token }) => {
+export const PassthroughSDK = ({
+  onExpire,
+  onFinish,
+  token,
+}: {
+  onExpire: () => void;
+  onFinish: () => void;
+  token: string;
+}) => {
   const divRef = React.useRef(null);
   const classes = useStyles();
   const theme = useTheme();
@@ -94,7 +102,7 @@ export const PassthroughSDK = ({ onExpire, onFinish, token }) => {
     }
   }, [divRef, token, theme.palette.mode, features]);
 
-  const handleSizeChange = (event, newSize) => {
+  const handleSizeChange = (event: React.MouseEvent<HTMLElement>, newSize: string | null) => {
     if (newSize !== null) {
       setSize(newSize);
     }

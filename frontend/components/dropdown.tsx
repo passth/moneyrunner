@@ -1,6 +1,8 @@
 import * as React from "react";
 import { Menu, MenuItem, Button } from "@mui/material";
 
+type Option = { name: string; display: string };
+
 export const Dropdown = ({
   icon,
   options,
@@ -9,9 +11,9 @@ export const Dropdown = ({
   testId,
 }: {
   icon: React.ReactNode;
-  options: Array<{ name: string; display: string }>;
-  selected: { name: string; display: string };
-  onSelect: (option: { name: string; display: string }) => void;
+  options: Option[];
+  selected: Option;
+  onSelect: (option: Option) => void;
   testId?: string;
 }) => {
   const [el, setEl] = React.useState<HTMLElement | null>(null);
@@ -24,7 +26,7 @@ export const Dropdown = ({
     setEl(null);
   };
 
-  const handleSelect = (option) => () => {
+  const handleSelect = (option: Option) => () => {
     onSelect(option);
     setEl(null);
   };

@@ -1,14 +1,16 @@
 import * as React from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import { useTypedParams } from "react-router-typesafe-routes";
 import { Page } from "components/page";
 import { LoadingSkeleton } from "components/loading";
 import * as api from "services/api";
 import { PassthroughSDK } from "components/passthrough_sdk";
 import { InvestorInfo } from "components/investor_info";
 import { Fund, Subscription } from "services/api";
+import { fundRoute } from "../routes";
 
 export function SubscriptionPage() {
-  const { fundId, subscriptionId } = useParams();
+  const { fundId, subscriptionId } = useTypedParams(fundRoute.subscription);
   const [fund, setFund] = React.useState<Fund | null>(null);
   const [subscription, setSubscription] = React.useState<Subscription | null>(null);
   const [token, setToken] = React.useState<string | null>(null);
@@ -33,7 +35,7 @@ export function SubscriptionPage() {
   }, []);
 
   const handleBackClick = () => {
-    navigate(`/fund/${fundId}`);
+    navigate(fundRoute.$buildPath({ params: { fundId } }));
   };
 
   if (isLoading) {

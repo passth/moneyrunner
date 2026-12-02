@@ -14,6 +14,7 @@ import { makeStyles } from "@mui/styles";
 
 import { Page } from "components/page";
 import * as api from "services/api";
+import { homeRoute } from "../routes";
 
 const useStyles = makeStyles((theme) => ({
   card: {
@@ -35,7 +36,7 @@ const useStyles = makeStyles((theme) => ({
 export const SettingsPage = () => {
   const classes = useStyles();
   const navigate = useNavigate();
-  const [settings, setSettings] = React.useState(null);
+  const [settings, setSettings] = React.useState<api.Settings | null>(null);
   const [loading, setLoading] = React.useState(true);
   const [saving, setSaving] = React.useState(false);
   const [toastOpen, setToastOpen] = React.useState(false);
@@ -93,7 +94,7 @@ export const SettingsPage = () => {
     }
   };
 
-  const handleToastClose = (event?: React.SyntheticEvent, reason?: string) => {
+  const handleToastClose = (event?: React.SyntheticEvent | Event, reason?: string) => {
     if (reason === "clickaway") {
       return;
     }
@@ -106,7 +107,7 @@ export const SettingsPage = () => {
 
   if (loading) {
     return (
-      <Page title="Settings" onBack={() => navigate("/")}>
+      <Page title="Settings" onBack={() => navigate(homeRoute.$path())}>
         <Box display="flex" justifyContent="center" mt={4}>
           <CircularProgress />
         </Box>
@@ -115,7 +116,7 @@ export const SettingsPage = () => {
   }
 
   return (
-    <Page title="Settings" onBack={() => navigate("/")}>
+    <Page title="Settings" onBack={() => navigate(homeRoute.$path())}>
       <Card className={classes.card} variant="outlined" elevation={0}>
         <CardContent>
           <Box className={classes.form}>

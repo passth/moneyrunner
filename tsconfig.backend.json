@@ -3,8 +3,11 @@
   "compilerOptions": {
     "sourceMap": false,
     "composite": true,
-    "moduleResolution": "node",
+    "module": "node16",
+    "moduleResolution": "node16",
     "outDir": "./dist/"
   },
-  "include": ["./backend/**/*"]
+  "include": [
+    "./backend/**/*"
+  ]
 }
