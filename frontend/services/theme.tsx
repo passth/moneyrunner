@@ -141,9 +141,9 @@ export const defaultTheme: ThemeDefinition = {
   type: "light",
   backgroundColor: "#FAF9FA",
   primaryColor: {
-    main: "#0089d6",
-    dark: "#0078c2",
-    light: "#00abf9",
+    main: "#006cb0",
+    dark: "#005a9e",
+    light: "#EEF6FB",
   },
 };
 
@@ -151,8 +151,8 @@ export const darkTheme: ThemeDefinition = {
   type: "dark",
   backgroundColor: "#212121",
   primaryColor: {
-    main: "#0089d6",
-    dark: "#0078c2",
-    light: "#00abf9",
+    main: "#4db8f5",
+    dark: "#0089d6",
+    light: "#12405F",
   },
 };
